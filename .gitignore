@@ -1,0 +1,5 @@
+fifo.vcd
+fifo_sim
+*.vcd
+*.exe
+*.o
