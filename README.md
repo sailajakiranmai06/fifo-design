@@ -31,6 +31,11 @@ to determine pass/fail. It covers:
 5. **Underflow protection** — attempts a read while empty, confirms it's safely ignored
 
 All five checks pass:
+### Waveform
+
+The waveform above shows: `wr_data` being written in sequence (A0–A7), `full` asserting once 
+the FIFO reaches capacity, the blocked write attempt (`FF`) being ignored, and `rd_data` reading 
+back the exact same sequence in order — confirming correct FIFO ordering.
 ## How to Run
 
 Requires [Icarus Verilog](http://bleyer.org/icarus/) (`iverilog` + `vvp`).
